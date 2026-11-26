@@ -55,6 +55,14 @@ export default function ContactPage() {
               >
                 hello@e-marriages.com
               </a>
+              <a
+                href="https://wa.me/923331127837"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 block text-sm text-navy/60 hover:text-navy"
+              >
+                WhatsApp: 0333-1127837
+              </a>
               <div className="mt-10 border-l border-champagne pl-5">
                 <p className="flex items-center gap-2 text-sm font-medium">
                   <ShieldCheck className="size-4 text-champagne" />
