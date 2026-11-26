@@ -20,6 +20,7 @@ function headingCase(text = "") {
   const lowerWords = new Set(["of", "for", "and"]);
   return String(text).replace(/\b([A-Za-z][A-Za-z'-]*)\b/g, (word) => {
     const lower = word.toLowerCase();
+    if (word.length > 1 && word === word.toUpperCase()) return word;
     if (lowerWords.has(lower)) return lower;
     return lower.charAt(0).toUpperCase() + lower.slice(1);
   });
