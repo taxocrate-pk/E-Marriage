@@ -9,11 +9,12 @@ import {
 import { SiteFooter, SiteHeader } from "@/components/site-shell";
 import EditorialDepth from "@/components/editorial-depth";
 import { getCountriesForService } from "@/lib/service-country-data";
+import { guidePages, guideSlugs } from "@/lib/guide-pages";
 
 export const metadata = {
   title: "Our International Marriage Services | E-Marriages",
   description:
-    "Explore court marriage, Online Nikah, international marriage and marriage-documentation services by country.",
+    "Explore court marriage, Online Nikah, international marriage, marriage-documentation services by country and Pakistan marriage guides.",
   alternates: { canonical: "https://e-marriages.com/our-services" },
 };
 
@@ -83,6 +84,43 @@ export default function ServicesPage() {
                   </div>
                 </section>
               ))}
+            </div>
+          </div>
+        </section>
+        <section
+          id="pakistan-guides"
+          className="scroll-mt-28 bg-white px-6 py-24 lg:px-10 lg:py-28"
+        >
+          <div className="mx-auto max-w-7xl">
+            <div className="grid gap-10 lg:grid-cols-[0.55fr_1.45fr]">
+              <div>
+                <FileCheck2 className="size-7 text-champagne" />
+                <h2 className="mt-6 font-serif text-4xl">
+                  Pakistan Marriage Guides
+                </h2>
+                <p className="mt-5 text-sm leading-7 text-navy/55">
+                  Detailed guidance on court marriage procedure, Nikah
+                  registration, NADRA marriage certificates, record corrections,
+                  Nikah Khawan arrangements and marriage laws by community in
+                  Pakistan.
+                </p>
+              </div>
+              <div className="grid gap-px overflow-hidden rounded-2xl bg-navy/10 sm:grid-cols-2">
+                {guideSlugs.map((slug) => (
+                  <Link
+                    key={slug}
+                    href={`/${slug}`}
+                    className="group flex flex-col justify-between gap-4 bg-white p-6 transition hover:bg-ivory"
+                  >
+                    <span className="font-serif text-xl">
+                      {guidePages[slug].shortTitle}
+                    </span>
+                    <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.15em] text-navy/55">
+                      Read guide <ArrowUpRight className="size-4 text-champagne" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
         </section>

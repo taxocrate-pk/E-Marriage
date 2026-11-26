@@ -12,6 +12,7 @@ import {
 import { SiteFooter, SiteHeader } from "@/components/site-shell";
 import { countries, countrySlugs } from "@/lib/country-data";
 import LongFormGuide from "@/components/long-form-guide";
+import { ogLogo } from "@/lib/brand";
 
 export function generateStaticParams() {
   return countrySlugs.map((country) => ({ country }));
@@ -30,6 +31,7 @@ export async function generateMetadata({ params }) {
       description: page.description,
       url: `https://e-marriages.com/countries/${country}`,
       type: "website",
+      images: [ogLogo],
     },
   };
 }

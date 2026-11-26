@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowUpRight,
   ChevronDown,
@@ -121,9 +122,14 @@ function Logo() {
       className="flex items-center gap-3"
       aria-label="E-Marriages home"
     >
-      <span className="flex size-10 items-center justify-center rounded-full border border-champagne/50 text-champagne">
-        <HeartHandshake className="size-5" strokeWidth={1.5} />
-      </span>
+      <Image
+        src="/images/brand/e-marriages-logo.png"
+        alt="E-Marriages logo"
+        width={44}
+        height={44}
+        priority
+        className="size-11 rounded-full object-contain"
+      />
       <span className="font-serif text-[1.2rem] tracking-[-0.02em] text-white">
         E-Marriages
       </span>
@@ -193,6 +199,12 @@ function Header() {
                 className="block rounded-lg px-4 py-3 text-sm text-white/75 hover:bg-white/10 hover:text-champagne"
               >
                 Marriage Documentation
+              </Link>
+              <Link
+                href="/our-services#pakistan-guides"
+                className="block rounded-lg px-4 py-3 text-sm text-white/75 hover:bg-white/10 hover:text-champagne"
+              >
+                Pakistan Marriage Guides
               </Link>
             </div>
           </div>

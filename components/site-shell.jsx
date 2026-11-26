@@ -19,12 +19,12 @@ export function Logo() {
       aria-label="E-Marriages home"
     >
       <Image
-        src="/images/brand/e-marriages-mark.png"
-        alt=""
-        width={48}
-        height={48}
+        src="/images/brand/e-marriages-logo.png"
+        alt="E-Marriages logo"
+        width={44}
+        height={44}
         priority
-        className="size-11 object-contain"
+        className="size-11 rounded-full object-contain"
       />
       <span className="font-serif text-[1.2rem] tracking-[-0.02em] text-white">
         E-Marriages
@@ -51,9 +51,19 @@ const courtMarriageCities = [
   ["Faisalabad", "/court-marriage-in-faisalabad"],
 ];
 
+const pakistanGuides = [
+  ["Court Marriage Procedure", "/court-marriage-and-marriage-registration-in-pakistan"],
+  ["Nikah Registration", "/nikah-registration-services-in-pakistan"],
+  ["NADRA Marriage Certificate", "/marriage-certificates-get-marriage-certificate-online"],
+  ["Nikah Nama & MRC Name Mismatch", "/nikah-nama-mrc-name-mismatch-overseas-pakistanis"],
+  ["Nikah Khawan Services", "/nikah-khuwan-services-in-pakistan"],
+  ["Civil Marriage in Pakistan", "/civil-marriage-service-in-pakistan"],
+];
+
 const serviceMenu = [
-  ["Court Marriage", "court-marriage", courtMarriageCities],
-  ["Online Nikah", "online-nikah", onlineNikahCountries],
+  ["Court Marriage", "/court-marriage", courtMarriageCities],
+  ["Online Nikah", "/online-nikah", onlineNikahCountries],
+  ["Pakistan Marriage Guides", "/our-services#pakistan-guides", pakistanGuides],
 ];
 
 export function SiteHeader() {
@@ -81,10 +91,10 @@ export function SiteHeader() {
               <ChevronDown className="size-3.5 transition group-hover/services:rotate-180" />
             </Link>
             <div className="invisible absolute left-0 top-full w-72 translate-y-2 rounded-xl border border-white/10 bg-navy p-2 opacity-0 shadow-2xl transition group-hover/services:visible group-hover/services:translate-y-0 group-hover/services:opacity-100">
-              {serviceMenu.map(([label, slug, serviceCountries]) => (
-                <div key={slug} className="group/item relative">
+              {serviceMenu.map(([label, menuHref, serviceCountries]) => (
+                <div key={menuHref} className="group/item relative">
                   <Link
-                    href={`/${slug}`}
+                    href={menuHref}
                     className="flex items-center justify-between rounded-lg px-4 py-3 text-sm text-white/75 hover:bg-white/10 hover:text-champagne"
                   >
                     <span>{label}</span>
@@ -170,8 +180,8 @@ export function SiteHeader() {
                 Our Services <ChevronDown className="size-3.5" />
               </summary>
               <div className="mt-4 space-y-4 border-l border-white/10 pl-4">
-                {serviceMenu.map(([label, slug, serviceCountries]) => (
-                  <details key={slug}>
+                {serviceMenu.map(([label, menuHref, serviceCountries]) => (
+                  <details key={menuHref}>
                     <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm text-white/75">
                       {label} <ChevronDown className="size-3.5" />
                     </summary>
@@ -278,6 +288,15 @@ export function SiteFooter() {
               <Link href="/remote-marriage">Remote marriage</Link>
               <Link href="/online-nikah">Online Nikah</Link>
               <Link href="/court-marriage">Court marriage</Link>
+              <Link href="/court-marriage-and-marriage-registration-in-pakistan">
+                Court marriage procedure
+              </Link>
+              <Link href="/nikah-khuwan-services-in-pakistan">
+                Nikah Khawan services
+              </Link>
+              <Link href="/civil-marriage-service-in-pakistan">
+                Civil marriage in Pakistan
+              </Link>
               <Link href="/court-marriage-in-faisalabad">
                 Court marriage Faisalabad
               </Link>
@@ -290,6 +309,15 @@ export function SiteFooter() {
             <div className="flex flex-col gap-3 text-sm text-white/60">
               <Link href="/marriage-documentation">Marriage documents</Link>
               <Link href="/marriage-certificate">Marriage certificate</Link>
+              <Link href="/marriage-certificates-get-marriage-certificate-online">
+                NADRA marriage certificate
+              </Link>
+              <Link href="/nikah-registration-services-in-pakistan">
+                Nikah registration
+              </Link>
+              <Link href="/nikah-nama-mrc-name-mismatch-overseas-pakistanis">
+                Name mismatch corrections
+              </Link>
               <Link href="/privacy-policy">Privacy policy</Link>
               <Link href="/terms">Terms of use</Link>
               <Link href="/legal-disclaimer">Legal disclaimer</Link>

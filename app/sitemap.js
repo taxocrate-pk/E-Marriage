@@ -1,4 +1,5 @@
 import { slugs } from "@/lib/page-data";
+import { guideSlugs } from "@/lib/guide-pages";
 import { countrySlugs } from "@/lib/country-data";
 import { serviceCountryRoutes } from "@/lib/service-country-data";
 
@@ -12,6 +13,12 @@ export default function sitemap() {
       priority: 1,
     },
     ...slugs.map((slug) => ({
+      url: `https://e-marriages.com/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    })),
+    ...guideSlugs.map((slug) => ({
       url: `https://e-marriages.com/${slug}`,
       lastModified: now,
       changeFrequency: "monthly",

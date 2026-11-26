@@ -1,0 +1,163 @@
+{
+  "slug": "nikah-nama-mrc-name-mismatch-overseas-pakistanis",
+  "shortTitle": "Nikah Nama and MRC Name Mismatch",
+  "title": "Nikah Nama and MRC Name Mismatch | E-Marriages",
+  "description": "Nikah Nama and MRC name mismatch: why spelling, name and date differences delay spouse visas, and how Union Council, NADRA and affidavit corrections work.",
+  "eyebrow": "Marriage Record Corrections for Overseas Visa Applications",
+  "heading": "Nikah Nama and MRC Name Mismatch: A Correction Guide for Overseas Pakistanis",
+  "lead": "A Nikah Nama and MRC name mismatch can delay a spouse visa, embassy attestation or foreign family registration. When a name, spelling, parentage, CNIC number or date differs between your Nikah Nama, NADRA Marriage Registration Certificate, CNIC, NICOP or passport, the record usually needs correcting at source. This guide explains why mismatches happen and the correction routes available.",
+  "cta": "Found a discrepancy in your marriage documents? Email hello@e-marriages.com with scans of the Nikah Nama, MRC and identity documents for a review before you apply.",
+  "sections": [
+    {
+      "h2": "Why Small Differences Cause Big Problems Abroad",
+      "blocks": [
+        "Immigration and registration authorities abroad compare every document in a file. If the wife's name on the Nikah Nama (the Muslim marriage contract) is spelt differently from her passport, or the MRC shows a different date of marriage, the officer may question whether the documents relate to the same people or the same marriage.",
+        "The result can be a request for further evidence, a delay or, in some cases, a refusal. Whether a minor difference matters is decided by the receiving authority, but material mismatches, such as a wrong identity number or a different spouse's name, should always be resolved before applying."
+      ]
+    },
+    {
+      "h2": "Where Mismatches Usually Come From",
+      "blocks": [
+        "The Nikah Nama is normally handwritten in Urdu by the Nikah Registrar. It is then registered with the Union Council or equivalent local authority under the Muslim Family Laws Ordinance, 1961, and a computerised MRC is issued through a Union Council linked to NADRA (the National Database and Registration Authority). Each stage involves copying or transliteration.",
+        "Common sources of error include:",
+        {
+          "ul": [
+            "Transliteration of Urdu names into English, such as Muhammad, Mohammad or Mohammed",
+            "A shortened name, nickname or missing surname on the Nikah Nama",
+            "A surname added or changed after marriage on a passport or CNIC",
+            "Data-entry mistakes in CNIC numbers, dates or parentage when the MRC was generated",
+            "Identity documents updated after the marriage was registered",
+            "A foreign spouse's name written in a different order from their passport"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "First Step: Identify Which Record Is Wrong",
+      "blocks": [
+        "Before asking anyone to correct anything, compare all documents side by side. The error may be in the MRC, the original Nikah Nama, the CNIC or NICOP, or even the passport. Correcting the wrong document can create a new inconsistency.",
+        "A simple discrepancy table helps you and your adviser see the problem clearly:",
+        {
+          "table": [
+            [
+              "Field",
+              "Nikah Nama",
+              "MRC",
+              "CNIC or NICOP",
+              "Passport"
+            ],
+            [
+              "Full name",
+              "Exact entry",
+              "Exact entry",
+              "Exact entry",
+              "Exact entry"
+            ],
+            [
+              "Father's name",
+              "Exact entry",
+              "Exact entry",
+              "Exact entry",
+              "Not usually shown"
+            ],
+            [
+              "CNIC number",
+              "Exact digits",
+              "Exact digits",
+              "Correct digits",
+              "Not applicable"
+            ],
+            [
+              "Date of marriage",
+              "Exact date",
+              "Exact date",
+              "Not applicable",
+              "Not applicable"
+            ]
+          ],
+          "caption": "Example discrepancy table for comparing marriage and identity documents"
+        },
+        "Keep the original signed Nikah Nama and any earlier certified copies. They are the primary evidence of what was actually recorded."
+      ]
+    },
+    {
+      "h2": "Correction Routes Under Pakistani Procedure",
+      "blocks": [
+        "The correct route depends on which document contains the error and how serious it is. Procedures vary between Union Councils, cantonment boards and provinces, so each office's current requirements should be confirmed.",
+        {
+          "h3": "MRC Data-Entry Errors"
+        },
+        "Where the original Nikah Nama is correct but the computerised MRC contains a typing error, a correction application is usually made to the Union Council or local authority that registered the marriage, supported by the Nikah Nama and identity documents. A corrected MRC can then normally be issued.",
+        {
+          "h3": "Errors in the Original Nikah Nama"
+        },
+        "If the mistake is in the handwritten Nikah Nama itself, correction is more sensitive because it changes the primary marriage record. Minor clerical errors may be correctable through the registering office with supporting affidavits, while substantive changes, such as a different name, date or disputed entry, may require a declaration from a competent court. No one should alter an old register privately.",
+        {
+          "h3": "CNIC, NICOP or Passport Differences"
+        },
+        "Where the marriage record is correct but your identity document differs, the correction may belong with NADRA for the CNIC or NICOP, or the Directorate General of Immigration and Passports for a Pakistani passport. In some cases, the marriage record is updated to match a corrected identity record instead."
+      ]
+    },
+    {
+      "h2": "When an Affidavit Can Help",
+      "blocks": [
+        "For transliteration differences, such as Ayesha and Aisha, an affidavit stating that both spellings refer to the same person is often used to support the file. Some foreign authorities accept this, sometimes alongside a deed poll or statutory declaration made abroad. An affidavit explains a discrepancy; it does not correct a wrong CNIC number or a different spouse's name.",
+        "Where an affidavit is used, it should be sworn before an oath commissioner or notary, list every spelling in use and attach copies of the documents concerned. If it will be filed abroad, it may also need attestation or an apostille. Using the same spelling consistently in all future applications reduces further questions."
+      ]
+    },
+    {
+      "h2": "Translation and Attestation Come After Correction",
+      "blocks": [
+        "A certified translator can transliterate a name accurately and add a translator's note, but a translation is not an official amendment. Translating an incorrect record differently from the original may itself raise concerns.",
+        "The sensible order is to verify the source, correct the record through the competent authority, obtain a fresh MRC or certified copy, arrange translation where requested and only then seek MOFA (Ministry of Foreign Affairs) attestation or apostille. MOFA may refer back documents that appear doubtful or incomplete, and attestation does not cure an underlying error."
+      ]
+    },
+    {
+      "h2": "Acting From Abroad",
+      "blocks": [
+        "Many corrections can be pursued through a relative or lawyer in Pakistan using an authenticated power of attorney, although some offices may require a spouse's personal appearance or biometric verification. Share scans first, keep originals safe and never send unique documents to an intermediary whose credentials you have not checked. No correction timeline or visa outcome can be promised."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is a minor spelling difference always a problem for a spouse visa?",
+      "Not always. Whether a spelling difference matters is decided by the receiving authority. Common transliteration variations are sometimes accepted with an explanatory affidavit, while differences in identity numbers, dates or names that suggest a different person are more serious. We recommend checking the destination's current guidance and resolving material mismatches before applying."
+    ],
+    [
+      "Who corrects an error in my NADRA MRC?",
+      "Generally, the Union Council or local authority that registered the marriage handles correction requests, using NADRA's computerised system. NADRA maintains the database, but the registering local authority is normally the starting point. You will usually need the original Nikah Nama, identity documents and a written application, and requirements vary between offices."
+    ],
+    [
+      "Can a translator fix a wrong name or CNIC number?",
+      "No. A translator can transliterate names consistently and add a note, but cannot lawfully change an incorrect entry in an official record. Wrong identity numbers, dates or names must be corrected by the competent authority. Using a translation to hide a discrepancy can create more serious problems with immigration authorities."
+    ],
+    [
+      "What if the mistake is in the original Nikah Nama?",
+      "Errors in the handwritten Nikah Nama are more sensitive because it is the primary marriage record. Minor clerical errors may sometimes be corrected through the registering office with affidavits, while substantive or disputed changes may require a court declaration. A lawyer should review the entry before any application is made."
+    ],
+    [
+      "Can I correct my marriage records while living abroad?",
+      "Often, yes. A relative or lawyer in Pakistan can usually pursue corrections using a power of attorney attested by a Pakistani embassy or consulate, or apostilled where applicable. Some offices may require personal appearance or biometric verification. We check the specific office's requirements before you sign any documents. Allow for postal or courier time when planning around a visa deadline."
+    ],
+    [
+      "Will MOFA attest documents that contain a mismatch?",
+      "You should not rely on it. MOFA may refer back documents that appear doubtful or incomplete, and attestation or apostille authenticates the document presented rather than correcting its contents. It is generally better to correct the record first and attest the corrected document. Attesting an uncorrected record can also mean paying twice once the correction is made."
+    ],
+    [
+      "Should I keep my old MRC after correction?",
+      "Yes. Keep earlier certified copies along with the corrected certificate and any correction letters. Foreign authorities sometimes ask why documents changed, particularly if an old copy was used in an earlier application. A clear paper trail helps you explain the correction. Store scans securely as well, in case originals are lost in transit."
+    ],
+    [
+      "What is the first step if my visa was refused over a mismatch?",
+      "Start by reading the refusal or request letter carefully to identify the exact concern. Then compare all original documents and prepare a discrepancy table. Once the incorrect record is identified, the competent authority can be approached for correction, and advice from an immigration lawyer in the destination country is also recommended."
+    ]
+  ],
+  "related": [
+    "marriage-certificates-get-marriage-certificate-online",
+    "nikah-registration-services-in-pakistan",
+    "certified-translation",
+    "marriage-documentation"
+  ],
+  "sourceUrl": "https://marriage.international/nikah-nama-mrc-name-mismatch-overseas-pakistanis/"
+}

@@ -11,6 +11,8 @@ import {
 } from "lucide-react";
 import { SiteFooter, SiteHeader } from "./site-shell";
 import LongFormGuide from "./long-form-guide";
+import { ContentSections } from "./content-blocks";
+import { organization } from "@/lib/brand";
 
 export default function ServicePage({ page }) {
   const pageName = page.shortTitle.toLowerCase();
@@ -38,11 +40,7 @@ export default function ServicePage({ page }) {
       {
         "@type": "Service",
         name: page.title,
-        provider: {
-          "@type": "Organization",
-          name: "E-Marriages",
-          url: "https://e-marriages.com",
-        },
+        provider: organization,
         areaServed: page.areaServed,
         description: page.description,
       },
@@ -247,6 +245,17 @@ export default function ServicePage({ page }) {
           </div>
         </section>
 
+        {page.extraSections?.length > 0 && (
+          <section className="px-6 py-24 lg:px-10 lg:py-28">
+            <div className="mx-auto max-w-3xl">
+              <p className="mb-10 text-xs uppercase tracking-[0.24em] text-champagne">
+                Pakistan-specific guidance
+              </p>
+              <ContentSections sections={page.extraSections} />
+            </div>
+          </section>
+        )}
+
         <LongFormGuide
           subject={page.shortTitle}
           country={page.areaServed}
@@ -284,7 +293,13 @@ export default function ServicePage({ page }) {
             <p className="mb-6 text-xs uppercase tracking-[0.24em] text-champagne">
               Continue your research
             </p>
-            <div className="grid gap-px overflow-hidden rounded-2xl bg-navy/10 md:grid-cols-3">
+            <div
+              className={`grid gap-px overflow-hidden rounded-2xl bg-navy/10 ${
+                page.related.length % 4 === 0
+                  ? "md:grid-cols-2 lg:grid-cols-4"
+                  : "md:grid-cols-3"
+              }`}
+            >
               {page.related.map((slug) => {
                 const item = page.relatedPages[slug];
                 return (

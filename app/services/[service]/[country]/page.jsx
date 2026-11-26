@@ -14,6 +14,7 @@ import {
   serviceCountryRoutes,
 } from "@/lib/service-country-data";
 import LongFormGuide from "@/components/long-form-guide";
+import { ogLogo, organization } from "@/lib/brand";
 
 function headingCase(text = "") {
   const lowerWords = new Set(["of", "for", "and"]);
@@ -42,6 +43,7 @@ export async function generateMetadata({ params }) {
       description: page.description,
       url,
       type: "website",
+      images: [ogLogo],
     },
   };
 }
@@ -88,7 +90,7 @@ export default async function ServiceCountryPage({ params }) {
         "@type": "LegalService",
         name: page.title,
         areaServed: page.country.name,
-        provider: { "@type": "Organization", name: "E-Marriages" },
+        provider: organization,
         url: `https://e-marriages.com/services/${service}/${country}`,
         serviceType: page.service.name,
       },

@@ -1,0 +1,245 @@
+{
+  "court-marriage": {
+    "source": "https://marriage.international/court-marriage/",
+    "sections": [
+      {
+        "h2": "Preparing Before You Travel to Pakistan",
+        "blocks": [
+          "Most delays in a court marriage arise from documents that are incomplete or not attested when the couple arrives. Because many overseas couples have a limited stay in Pakistan, it is sensible to start the preparation remotely. Before booking flights, it generally helps to:",
+          {
+            "ul": [
+              "Send clear copies of passports, CNIC or NICOP and any previous marriage or divorce records for review",
+              "Obtain any single-status, divorce or conversion documents from your country of residence and arrange their attestation or apostille",
+              "Agree the Haq Mehr and any additional Nikah Nama clauses, such as delegated right of divorce, in advance",
+              "Identify two adult witnesses who will be available on the planned date with their CNICs",
+              "Allow time after the Nikah for registration, the MRC and any authentication the destination country requires"
+            ]
+          },
+          "We confirm the checklist in writing, so you travel knowing what is still outstanding and what can only be completed in person."
+        ]
+      },
+      {
+        "h2": "Common Misconceptions About Court Marriage in Pakistan",
+        "blocks": [
+          {
+            "ul": [
+              "A court marriage is not performed by a judge and does not create a different type of marriage from a Nikah.",
+              "There is no 30-day notice or public announcement requirement for a Muslim Nikah in Pakistan.",
+              "Affidavits alone do not make a marriage; the Nikah must be solemnised and registered.",
+              "A stamp-paper agreement or an unregistered Nikah Nama is not a substitute for Union Council registration.",
+              "Recognition abroad is not automatic and should be checked in the destination country."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "online-nikah": {
+    "source": "https://marriage.international/online-nikah-service-in-pakistan/",
+    "sections": [
+      {
+        "h2": "Roles at the Nikah and Who Must Be Present",
+        "blocks": [
+          "Clients often ask who actually needs to attend in Pakistan. The table summarises the usual roles in a proxy Nikah; specific requirements can vary with the Nikah Registrar and the facts of each case.",
+          {
+            "table": [
+              [
+                "Role",
+                "Who Usually Fills It",
+                "Present in Pakistan?",
+                "Key Document"
+              ],
+              [
+                "Partner abroad",
+                "Overseas groom or bride",
+                "No, represented by wakeel",
+                "Attested Nikah power of attorney"
+              ],
+              [
+                "Wakeel (representative)",
+                "Trusted adult relative or nominee",
+                "Yes",
+                "CNIC and original power of attorney"
+              ],
+              [
+                "Other party",
+                "Partner living in Pakistan, or their wakeel",
+                "Yes, normally",
+                "CNIC, NICOP or passport"
+              ],
+              [
+                "Witnesses",
+                "Two adult witnesses",
+                "Yes",
+                "CNICs of witnesses"
+              ],
+              [
+                "Nikah Khawan or Registrar",
+                "Authorised person for the area",
+                "Yes",
+                "Nikah Nama register"
+              ]
+            ],
+            "caption": "Typical roles in a proxy (online) Nikah solemnised in Pakistan"
+          },
+          "On the question of a wali (guardian), Pakistani courts following the Hanafi view have generally held that an adult Muslim woman may consent to her own Nikah. Many families still involve a wali, and practice differs between schools of thought, so this is discussed at the planning stage."
+        ]
+      },
+      {
+        "h2": "Common Mistakes Overseas Couples Should Avoid",
+        "blocks": [
+          {
+            "ul": [
+              "Using a general power of attorney instead of one specific to the Nikah and its terms",
+              "Signing the authority before a local notary without completing the attestation or apostille stage",
+              "Treating a video-only ceremony or an unregistered Nikah Nama as complete for official purposes",
+              "Leaving the Haq Mehr and other Nikah Nama clauses undecided until the day of the Nikah",
+              "Assuming recognition abroad is automatic without checking the destination country's rules"
+            ]
+          },
+          "Each of these can lead to delays at registration, refusal of an MRC application or questions during a visa process. Careful preparation at the start is usually far quicker than correcting records later."
+        ]
+      }
+    ]
+  },
+  "marriage-registration": {
+    "source": "https://marriage.international/marriage-registration-services-in-pakistan/",
+    "sections": [
+      {
+        "h2": "Why Registration in Pakistan Matters for Couples Living Abroad",
+        "blocks": [
+          "A religious ceremony may be complete in the eyes of the families, but foreign authorities, banks, employers and immigration departments normally want a government record. In Pakistan that record is created through registration with the competent local office, usually the Union Council, which is the smallest unit of local government.",
+          "For overseas clients, registration is often the step that unlocks everything else. It is the basis for a computerised Marriage Registration Certificate (MRC) from NADRA, the National Database and Registration Authority, for updating identity documents, and for attestation or apostille so the certificate can be presented in another country.",
+          {
+            "ul": [
+              "Spouse and family visa applications in the UK, USA, Canada, the Gulf, Europe and Australia",
+              "Updating CNIC or NICOP records and NADRA family registration",
+              "Inheritance, property and succession matters in Pakistan",
+              "Name changes on passports and other identity documents",
+              "Evidence of marital status in future family court proceedings"
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Pakistan Has Several Registration Laws, Not One",
+        "blocks": [
+          "Pakistan does not have a single secular marriage law that applies to everyone. Marriages are generally governed by the personal or religious law of the parties, and each community has its own statute for solemnisation and registration. Choosing the wrong route, or assuming one community's procedure applies to another, is a frequent cause of rejected documents.",
+          "The table below summarises the main routes. It is a general guide only; provincial rules, local notifications and the current practice of the registering office should be verified for each case.",
+          {
+            "table": [
+              [
+                "Community",
+                "Main Law",
+                "Who Solemnises or Records",
+                "Where It Is Registered"
+              ],
+              [
+                "Muslim",
+                "Muslim Family Laws Ordinance, 1961 and provincial rules",
+                "Nikah Khawan solemnises; licensed Nikah Registrar completes the Nikah Nama",
+                "Union Council (or equivalent local body), then NADRA MRC"
+              ],
+              [
+                "Christian",
+                "Christian Marriage Act, 1872",
+                "Licensed minister of religion or Marriage Registrar",
+                "Church or Marriage Registrar records, with local registration where required"
+              ],
+              [
+                "Hindu (Islamabad, Punjab, KP, Balochistan)",
+                "Hindu Marriage Act, 2017",
+                "Hindu rites; registrar appointed under the Act",
+                "Registrar notified by the government, generally at local level"
+              ],
+              [
+                "Hindu (Sindh)",
+                "Sindh Hindu Marriage Act, 2016 (as amended)",
+                "Hindu rites; registrar appointed under the Act",
+                "Registrar notified by the Sindh Government"
+              ],
+              [
+                "Sikh (Punjab)",
+                "Punjab Sikh Anand Karaj Marriage Act, 2018",
+                "Anand Karaj ceremony",
+                "Registrar notified under the Act, generally at Union Council level"
+              ]
+            ],
+            "caption": "Main marriage registration routes in Pakistan (general overview, subject to verification)"
+          },
+          "Our [civil marriage guide](/civil-marriage-service-in-pakistan) explains these routes, and the [Nikah registration guide](/nikah-registration-services-in-pakistan) covers the Union Council process for Muslim marriages."
+        ]
+      }
+    ]
+  },
+  "marriage-documentation": {
+    "source": "https://marriage.international/marriage-documentatin-certificates-pakistani-and-international-use/",
+    "sections": [
+      {
+        "h2": "Which Pakistani Marriage Records Foreign Authorities Accept",
+        "blocks": [
+          "For a marriage registered in Pakistan, the documentation is not a single paper. Confusion between the different records is one of the most common reasons files are rejected abroad, so it helps to know what each one is.",
+          {
+            "table": [
+              [
+                "Document",
+                "Issued By",
+                "What It Proves",
+                "Usually Accepted Abroad?"
+              ],
+              [
+                "Nikah Nama",
+                "Licensed Nikah Registrar",
+                "The marriage contract and its terms",
+                "Often requested alongside the MRC"
+              ],
+              [
+                "NADRA Marriage Registration Certificate (MRC)",
+                "Union Council, through NADRA's system",
+                "Civil registration of the marriage",
+                "Yes, normally the key document"
+              ],
+              [
+                "Family Registration Certificate (FRC)",
+                "NADRA",
+                "Family composition in NADRA records",
+                "Sometimes requested as supporting evidence"
+              ],
+              [
+                "Mosque or ceremonial Nikah certificate",
+                "Mosque or officiant",
+                "That a religious ceremony took place",
+                "Generally not on its own"
+              ],
+              [
+                "Decorative certificate",
+                "Private printer",
+                "Nothing legal; commemorative only",
+                "No"
+              ]
+            ],
+            "caption": "General guide; the receiving authority decides which documents it accepts."
+          },
+          "NADRA is Pakistan's National Database and Registration Authority, and the Union Council is the local government office where marriages are registered. If your marriage has not yet been registered, that must be done before any attestation; our [Nikah registration](/nikah-registration-services-in-pakistan) and [NADRA MRC](/marriage-certificates-get-marriage-certificate-online) guides explain how."
+        ]
+      },
+      {
+        "h2": "Common Reasons Pakistani Marriage Documents Are Rejected",
+        "blocks": [
+          "Most rejections are avoidable with a careful review at the start:",
+          {
+            "ul": [
+              "Spellings of names in the Nikah Nama or MRC differing from passports",
+              "Submitting a mosque certificate or decorative certificate instead of the registered record",
+              "A handwritten or incomplete MRC where a computerised NADRA MRC is required",
+              "Apostille obtained when the destination needed embassy legalisation, or the other way round",
+              "Translations that do not meet the receiving authority's format",
+              "Altered or unclear scans; corrections must come from the issuing authority"
+            ]
+          },
+          "Where records contain mismatches, the correction route usually runs through the Union Council and NADRA first, and our [Nikah Nama and MRC name mismatch guide](/nikah-nama-mrc-name-mismatch-overseas-pakistanis) explains the options."
+        ]
+      }
+    ]
+  }
+}

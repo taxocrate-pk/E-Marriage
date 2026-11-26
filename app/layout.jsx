@@ -1,7 +1,9 @@
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
+import { organization } from "@/lib/brand";
 
 export const metadata = {
+  metadataBase: new URL("https://e-marriages.com"),
   title:
     "E-Marriages - International Marriage & Cross-Border Marriage Services",
   description:
@@ -15,23 +17,15 @@ export const metadata = {
     description:
       "Professional services for international and cross-border marriages",
     type: "website",
-  },
-  icons: {
-    icon: [
+    siteName: "E-Marriages",
+    images: [
       {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
+        url: "/images/brand/e-marriages-logo.png",
+        width: 512,
+        height: 512,
+        alt: "E-Marriages logo",
       },
     ],
-    apple: "/apple-icon.png",
   },
 };
 
@@ -49,6 +43,15 @@ export default function RootLayout({ children }) {
         <meta charSet="utf-8" />
       </head>
       <body className="antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              ...organization,
+            }),
+          }}
+        />
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
