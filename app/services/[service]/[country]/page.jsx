@@ -80,7 +80,7 @@ export default async function ServiceCountryPage({ params }) {
     ["Can a divorced person arrange an Online Nikah?", "The previous marriage’s termination and present eligibility should be reviewed first. Relevant divorce, dissolution or death records should be provided before arrangements are fixed."],
     ["Will Pakistani marriage documents automatically work abroad?", "No. Translation, authentication, attestation or further evidence may be required depending on the receiving authority."],
     ["Can immigration or visa approval be guaranteed?", "No. Marriage documentation can be prepared carefully, but immigration and visa decisions remain with the relevant authority."],
-    ["Which legal team handles these matters?", "Karachi coordination may involve Shankar Lal Kataria, Mohsin Ali Mirani, Zaheer Ashraf Qazi and Sobia Mohsin as relevant. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court, and Lahore matters through Junaid Kahloon, Advocate High Court."],
+    ["Which legal team handles these matters?", "Karachi coordination may involve Mohsin Ali Shah, Consulting Lawyer; Chairman, Qanoon Group. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court, and Lahore matters through Junaid Kahloon, Advocate High Court."],
     [`How do we start an Online Nikah matter connected with ${page.country.name}?`, "Send both parties’ countries and cities, nationality, marital status, proposed date and intended document use so the team can identify the initial documents and next practical step."],
   ];
   const faqs = page.fresh?.faqs?.length ? page.fresh.faqs : genericFaqs;
