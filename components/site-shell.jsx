@@ -44,10 +44,6 @@ const onlineNikahCountries = [
 ];
 
 const courtMarriageCities = [
-  ["Karachi", "/court-marriage-in-karachi"],
-  ["Lahore", "/court-marriage-in-lahore"],
-  ["Islamabad", "/court-marriage-in-islamabad"],
-  ["Rawalpindi", "/court-marriage-in-rawalpindi"],
   ["Faisalabad", "/court-marriage-in-faisalabad"],
 ];
 
