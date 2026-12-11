@@ -5,21 +5,6 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // 11 Dec 2026 (owner): marriage.international is live again. The six guides copied from it
-      // 301 back to their original URLs there (see docs/marriage-international-migration.md).
-      ...[
-        'civil-marriage-service-in-pakistan',
-        'court-marriage-and-marriage-registration-in-pakistan',
-        'marriage-certificates-get-marriage-certificate-online',
-        'nikah-khuwan-services-in-pakistan',
-        'nikah-nama-mrc-name-mismatch-overseas-pakistanis',
-        'nikah-registration-services-in-pakistan',
-      ].map((slug) => ({
-        source: `/${slug}`,
-        has: [{ type: 'host', value: 'e-marriages.com' }],
-        destination: `https://marriage.international/${slug}/`,
-        permanent: true,
-      })),
       { source: '/court-marriage-services-in-pakistan', destination: '/court-marriage-in-pakistan', permanent: true },
       { source: '/ourt-marriage-in-procedure-islamabad-rawalpindi-fees-cost', destination: '/court-marriage-in-pakistan', permanent: true },
       { source: '/court-marriage-process-in-lahore-fees-cost-and-requirements', destination: '/court-marriage-in-pakistan', permanent: true },

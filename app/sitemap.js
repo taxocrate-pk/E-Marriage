@@ -1,4 +1,5 @@
 import { slugs } from "@/lib/page-data";
+import { guideSlugs } from "@/lib/guide-pages";
 import { serviceCountryRoutes } from "@/lib/service-country-data";
 
 export default function sitemap() {
@@ -16,7 +17,12 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.8,
     })),
-    // Guides copied from marriage.international now 301 back there (11 Dec 2026), so they are left out.
+    ...guideSlugs.map((slug) => ({
+      url: `https://e-marriages.com/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    })),
     ...serviceCountryRoutes.map(({ service, country }) => ({
       url: `https://e-marriages.com/services/${service}/${country}`,
       lastModified: now,
