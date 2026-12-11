@@ -1,197 +1,225 @@
 {
   "slug": "civil-marriage-service-in-pakistan",
-  "shortTitle": "Civil Marriage in Pakistan",
-  "title": "Civil Marriage in Pakistan: Laws and Options | E-Marriages",
-  "description": "Civil marriage in Pakistan explained for overseas and foreign couples: personal-law marriages, non-Muslim statutes, interfaith issues and embassy ceremonies.",
-  "eyebrow": "Personal-Law Marriage Guidance for International Couples",
-  "heading": "Civil Marriage in Pakistan: What the Law Allows for Overseas and Foreign Couples",
-  "lead": "Civil marriage in Pakistan is a common search for overseas Pakistanis and foreign nationals who expect a secular registry-office wedding. Pakistan has no general civil-marriage law that applies to everyone; marriages are solemnised and registered under the personal or religious law of the parties. We explain the lawful routes, the registration records produced and how they are later used abroad.",
-  "cta": "Unsure which marriage route applies to you? Email hello@e-marriages.com with both parties' religion, nationality and the country where the marriage will be used, for a case review before you travel.",
+  "shortTitle": "Civil Marriage for Foreigners in Pakistan",
+  "title": "Civil Marriage for Foreigners in Pakistan: Route Finder | E-Marriages",
+  "description": "Civil marriage for foreigners in Pakistan: find the lawful route for your couple, from Nikah to Christian, Hindu or Sikh registration or an embassy wedding.",
+  "eyebrow": "A Route Finder for Mixed-Nationality and Foreign Couples",
+  "heading": "Civil Marriage for Foreigners in Pakistan: Which Route Fits Your Couple?",
+  "lead": "Civil marriage for foreigners in Pakistan is usually searched by couples who expect to book a registry office, sign a register and leave with a certificate. That office does not exist in Pakistan. This route finder starts from who the two of you are, your nationality, your faith and where you will live afterwards, and points you to the lawful route that fits, along with the record it produces.",
+  "cta": "Tell us the nationality and religion of each partner and the country where you will live after marriage. Email hello@e-marriages.com and we will tell you which route applies before you book travel.",
   "sections": [
     {
-      "h2": "Why Pakistan Has No Registry-Office Wedding",
+      "h2": "Civil Marriage for Foreigners in Pakistan: The Short Answer",
       "blocks": [
-        "In the UK, Canada or most of Europe, a couple can marry before a state registrar regardless of religion. Pakistan works differently. There is no secular marriage statute open to all citizens and foreigners, and no registry office where a non-religious ceremony replaces a religious one.",
-        "Instead, each community marries under its own family law. A marriage between Muslims is a Nikah, registered with the Union Council (the local government office) under the Muslim Family Laws Ordinance, 1961. Christians, Hindus and Sikhs have their own statutes and registration systems.",
-        "The registration that follows is civil in effect: it records the marriage in official government records and, for Muslim marriages, leads to a computerised NADRA Marriage Registration Certificate (MRC). NADRA is Pakistan's National Database and Registration Authority. So the ceremony follows personal law, but the record is a state record.",
-        "This matters for planning. Couples who arrive expecting a short registry appointment sometimes find they need different documents, a religious officiant or an embassy alternative. Knowing the position early avoids wasted travel and allows the correct route to be prepared in advance."
+        "Pakistan has no secular marriage law open to every citizen and visitor. Each community marries under its own family statute, and the state then records the marriage. For a foreign partner, that means the question is never simply how to book a civil wedding, but which law your couple falls under.",
+        "The record that comes out of that process is still a government record. A Muslim marriage is registered with the Union Council and produces a computerised NADRA Marriage Registration Certificate (MRC). Christian, Hindu and Sikh marriages are entered under their own Acts. So the ceremony follows personal law, while the paperwork is civil in effect, and that paperwork is what an embassy abroad will ask to see.",
+        "Most couples who contact us about civil marriage for foreigners in Pakistan fall into one of five situations. Find yours in the table below, then read the section that matches it."
       ]
     },
     {
-      "h2": "Marriage Laws by Community",
+      "h2": "Find Your Couple Type",
       "blocks": [
-        "The statute that applies depends on the religion of the parties and, for some communities, the province. The table gives a general overview; local rules and current practice should be verified for each case.",
+        {
+          "table": [
+            [
+              "Your couple",
+              "Usual lawful route in Pakistan",
+              "Record you receive"
+            ],
+            [
+              "Pakistani Muslim and foreign Muslim",
+              "Nikah under the Muslim Family Laws Ordinance, 1961",
+              "Nikah Nama, Union Council entry, NADRA MRC"
+            ],
+            [
+              "Pakistani Muslim man and foreign Christian or Jewish woman",
+              "Nikah, without conversion of the woman",
+              "Nikah Nama, Union Council entry, NADRA MRC"
+            ],
+            [
+              "Pakistani Muslim woman and foreign non-Muslim man",
+              "Generally not recognised unless the man has genuinely converted to Islam",
+              "Nikah records only after a valid conversion"
+            ],
+            [
+              "Two Christians, at least one foreign",
+              "Christian Marriage Act, 1872",
+              "Marriage register entry and certificate"
+            ],
+            [
+              "Two foreign nationals with no Pakistani partner",
+              "Often their own embassy, or marriage at home",
+              "Certificate under their own country's law"
+            ]
+          ],
+          "caption": "Route finder for civil marriage for foreigners in Pakistan (general guide; each case is checked individually)"
+        },
+        "Hindu and Sikh couples have their own statutes too, covered further down. If your situation does not appear in the table, for example a previous marriage abroad or a recent conversion, a lawful route still exists in most cases but needs a closer look at the documents."
+      ]
+    },
+    {
+      "h2": "Pakistani Muslim Marrying a Foreign Muslim",
+      "blocks": [
+        "This is the most straightforward case. The marriage is a Nikah, solemnised before two adult witnesses and recorded on the official Nikah Nama by a Nikah Registrar licensed by the Union Council. Section 5 of the Muslim Family Laws Ordinance, 1961 requires the marriage to be registered, and the Union Council then enters it in NADRA's system so that the MRC can be issued.",
+        "The foreign partner normally brings a passport with a valid Pakistani visa and the entry stamp. Some Registrars and councils also ask for a single-status or no-impediment certificate from the partner's home country. If either of you has been married before, proof that the earlier marriage ended lawfully is needed.",
+        "If one partner cannot travel, a Nikah can usually be performed through a representative appointed by power of attorney. Our [online Nikah service](/online-nikah) explains how that works and what the receiving country may think of it."
+      ]
+    },
+    {
+      "h2": "Interfaith Couples: Where the Law Draws Lines",
+      "blocks": [
+        "Interfaith couples are where a civil marriage for foreigners in Pakistan most often turns out to be impossible in the form they imagined, and where careful advice matters most. Because personal law applies, the faith of each partner decides what is allowed.",
+        {
+          "ul": [
+            "A Muslim man may marry a Christian or Jewish woman by Nikah under Islamic law as applied in Pakistan. She does not have to convert, and the Nikah is registered in the usual way.",
+            "A Muslim woman marrying a non-Muslim man: under the prevailing interpretation of Islamic law in Pakistan, such a marriage is generally not recognised unless the man converts to Islam.",
+            "A Muslim and a follower of a faith other than Christianity or Judaism: the position is more restrictive and must be reviewed case by case.",
+            "Two non-Muslims of different faiths: the applicable statute and registering officer depend on the communities involved."
+          ]
+        },
+        "Pakistani courts insist that any change of religion is the free decision of an adult and look closely at conversion and consent. A conversion made only to satisfy a form is a risk for the marriage itself and for the immigration file that later relies on it. Our page on [interfaith marriage in Pakistan](/interfaith-marriage-in-pakistan) explains the documents usually requested where a partner has converted."
+      ]
+    },
+    {
+      "h2": "Christian, Hindu and Sikh Couples",
+      "blocks": [
+        "Non-Muslim couples marry under their own statutes, each with its own officiant and register.",
         {
           "table": [
             [
               "Community",
-              "Main Law",
-              "Who Solemnises",
-              "Registration Record"
-            ],
-            [
-              "Muslim",
-              "Muslim Family Laws Ordinance, 1961",
-              "Nikah Khawan, recorded by a licensed Nikah Registrar",
-              "Nikah Nama, Union Council entry, NADRA MRC"
+              "Statute",
+              "Who conducts and records the marriage"
             ],
             [
               "Christian",
               "Christian Marriage Act, 1872",
-              "Licensed minister or appointed Marriage Registrar",
-              "Marriage register and certificate, with local registration where applicable"
+              "A licensed minister of religion or a Marriage Registrar appointed under the Act"
             ],
             [
-              "Hindu",
-              "Hindu Marriage Act, 2017 (ICT, Punjab, KP, Balochistan); Sindh Hindu Marriage Act, 2016",
-              "According to Hindu rites, with a Marriage Registrar",
-              "Registration under the relevant Act"
+              "Hindu (Islamabad, Punjab, Khyber Pakhtunkhwa, Balochistan)",
+              "Hindu Marriage Act, 2017",
+              "Hindu rites, with registration by the Marriage Registrar"
             ],
             [
-              "Sikh",
+              "Hindu (Sindh)",
+              "Sindh Hindu Marriage Act, 2016",
+              "Hindu rites, with registration under the Sindh Act"
+            ],
+            [
+              "Sikh (Punjab)",
               "Punjab Sikh Anand Karaj Marriage Act, 2018",
-              "Anand Karaj ceremony",
-              "Registration under the Act (Punjab)"
+              "Anand Karaj ceremony, with registration under the Act"
             ]
           ],
-          "caption": "General overview only; rules, forms and registering offices can differ by province and district."
+          "caption": "Personal-law statutes for non-Muslim marriages in Pakistan; implementation can differ between districts"
         },
-        "Where a statute is new or provincial, implementation can vary between districts. We check which office registers the marriage in the area where it will take place before any step is taken."
+        "The newer Hindu and Sikh laws are not applied in exactly the same way in every district, and some registering offices see few such cases. Before a date is fixed, the registering office for the area where the ceremony will happen should confirm what it needs from a foreign partner."
       ]
     },
     {
-      "h2": "Interfaith Marriages: A Careful Legal Position",
+      "h2": "Civil Marriage for Foreigners in Pakistan When Neither Partner Is Pakistani",
       "blocks": [
-        "Interfaith marriage is the area where international couples most often need individual advice. Because Pakistan applies personal law, the faith of each party affects whether a marriage can be solemnised and recognised.",
-        {
-          "ul": [
-            "Muslim man and Christian or Jewish woman: generally permitted under Islamic law as a Nikah, and normally registered in the same way as other Nikahs",
-            "Muslim woman and non-Muslim man: under the prevailing interpretation of Islamic law in Pakistan, such a marriage is generally not recognised unless the man converts to Islam",
-            "Muslim and a follower of another faith: rules differ, and the position should be reviewed case by case",
-            "Two non-Muslims of different faiths: the applicable statute and registration route depend on the communities involved"
-          ]
-        },
-        "Pakistani courts require any change of religion to be a genuine, voluntary decision by an adult, and they examine conversion and consent closely. Where a non-Muslim partner has converted, a certificate of conversion or affidavit may be requested. This page sets out the legal position only; a case review is recommended before any ceremony is arranged."
-      ]
-    },
-    {
-      "h2": "Options for Foreign Couples Who Want a Civil Ceremony",
-      "blocks": [
-        "Two foreign nationals visiting Pakistan, or a couple who specifically want a secular marriage, may find that Pakistani law cannot offer one. In that situation the usual alternatives are:",
-        {
-          "ul": [
-            "Marrying under their own country's law, for example at their embassy or consulate in Islamabad, where the embassy offers marriage services, subject to the embassy's rules",
-            "Holding a civil ceremony in their home country, and a religious or cultural celebration in Pakistan afterwards",
-            "Marrying under the personal law that applies to them in Pakistan, if both parties qualify, and then registering the marriage"
-          ]
-        },
-        "Many embassies do not perform marriages, and those that do may limit the service to their own nationals. Always confirm directly with the embassy and with a family lawyer in your home country whether the marriage will be recognised there."
-      ]
-    },
-    {
-      "h2": "Eligibility and Consent Requirements",
-      "blocks": [
-        "Whatever law applies, certain conditions are generally required. Both parties must give free consent, without coercion, and must meet the legal age requirements of the province where the marriage takes place. Under current law the minimum age of marriage is 18 for both parties in Punjab (2026), Sindh (Sindh Child Marriages Restraint Act, 2013) and Islamabad Capital Territory (2025); the law of the province where the marriage takes place applies.",
-        "Neither party may be within a prohibited relationship or already married in a way the applicable law does not permit. For a Muslim man who is already married, the permission procedure under Section 6 of the Muslim Family Laws Ordinance, 1961 generally applies. A previous marriage must have lawfully ended, with proof such as a divorce decree or death certificate."
-      ]
-    },
-    {
-      "h2": "Documents Commonly Requested",
-      "blocks": [
-        "Exact requirements depend on the community, the registering office and the nationality of each party. The following are commonly requested, and additional documents may be asked for, subject to verification:",
-        {
-          "ul": [
-            "Pakistani CNIC (national identity card) or NICOP (identity card for overseas Pakistanis)",
-            "Valid passport and Pakistani visa for a foreign national",
-            "Proof of single status, or a certificate of no impediment issued by the foreign national's country, where requested",
-            "Divorce decree or death certificate where a previous marriage has ended",
-            "Certificate of conversion, where applicable",
-            "Details and identity documents of witnesses",
-            "Certified translations of foreign documents not in English or Urdu"
-          ]
-        },
-        "We review the file in advance so that names, dates and identity numbers match across every document, which avoids later problems with visas and family records abroad."
-      ]
-    },
-    {
-      "h2": "How Our Team Assists",
-      "blocks": [
-        "Our service is legal guidance and coordination under Pakistani law. Depending on your situation, we can help with the following:",
+        "When neither partner is Pakistani, a civil marriage for foreigners in Pakistan is usually not available under Pakistani law unless both partners qualify under one of the personal-law statutes. Union Council registration under the 1961 Ordinance is built around Muslim citizens of Pakistan, so councils do not routinely register a marriage between two foreigners.",
+        "The practical options are usually these:",
         {
           "ol": [
-            "Identify which law and registration route apply to your circumstances.",
-            "Check documents and advise on any foreign-national requirements before you travel.",
-            "Coordinate with the Nikah Khawan, minister or registrar, and arrange witnesses where needed.",
-            "Follow up registration and the certificate issued after it.",
-            "Explain which translation and authentication steps the destination authority is likely to ask for."
+            "Ask your own embassy or consulate in Islamabad whether it offers marriage services. Many do not, and those that do may limit them to their own nationals.",
+            "Marry at home under your own country's civil law, then hold a religious or family celebration in Pakistan.",
+            "If both of you qualify under a Pakistani personal law, for example as Muslims or as Christians, marry under that law and obtain the local record, after confirming how your own country will treat it."
           ]
         },
-        "We do not quote fixed fees or timelines on this page, because both depend on the route, the district and the documents involved. Our professional fees are explained once your case is reviewed, separately from any official charges."
+        "Whichever you choose, check recognition at home before travelling. A ceremony that is lawful in Pakistan may still need extra steps to be registered in your country of residence."
       ]
     },
     {
-      "h2": "Using the Marriage Record Abroad",
+      "h2": "Conditions Every Route Shares",
       "blocks": [
-        "A Pakistani marriage record is often needed for spouse visas, residence applications or updating civil status overseas. Foreign authorities usually ask for the registration document, such as the NADRA MRC, rather than a religious certificate alone. A certified English translation and attestation or apostille by the Ministry of Foreign Affairs (MOFA) are commonly requested, depending on the destination country.",
-        "Recognition is decided by the law of the country where you live, not by Pakistan. For example, UK marriage recognition and spouse visa questions should be checked with a UK family or immigration lawyer. We prepare the Pakistani side of the paperwork so that it is complete and consistent."
+        "Whatever statute applies, some conditions are common to all of them:",
+        {
+          "ul": [
+            "Free consent of both partners, with no pressure from family or anyone else.",
+            "Legal age under the law of the province where the marriage takes place. Under current law the minimum age of marriage is 18 for both parties in Punjab (2026), Sindh (Sindh Child Marriages Restraint Act, 2013) and Islamabad Capital Territory (2025).",
+            "No prohibited relationship between the partners.",
+            "Any earlier marriage lawfully ended, shown by a divorce decree or death certificate.",
+            "For a Muslim man who already has a wife, prior permission from the Arbitration Council under section 6 of the Muslim Family Laws Ordinance, 1961."
+          ]
+        },
+        "There is no public notice or waiting period before marriage in Pakistan. That requirement belongs to laws such as India's Special Marriage Act, and some foreign websites describe it wrongly for Pakistan."
+      ]
+    },
+    {
+      "h2": "Papers a Foreign Partner Should Prepare Before Travelling",
+      "blocks": [
+        "Most delays for foreign couples come from papers that were not ready before the flight. Prepare these at home, where originals and attestation are easier to arrange:",
+        {
+          "ul": [
+            "Passport valid for the whole trip, and a Pakistani visa",
+            "A single-status or no-impediment certificate, if your country issues one",
+            "A divorce decree or death certificate for any earlier marriage",
+            "A certificate of conversion, where it applies",
+            "Attestation by the Pakistani mission, or an apostille, on documents issued abroad, with an English translation if they are in another language"
+          ]
+        },
+        "Names should be spelt exactly as in the passport on every document. If you need translations, our [certified translation service](/certified-translation) prepares them in a form Pakistani offices and foreign embassies expect."
+      ]
+    },
+    {
+      "h2": "After the Ceremony: Making the Record Work at Home",
+      "blocks": [
+        "The record from Pakistan is only half the job. Your home authorities decide whether to recognise the marriage and what they need to see. They usually ask for the registration document, such as the NADRA MRC for a Nikah, rather than a religious certificate alone, together with a translation and an apostille or attestation by the Ministry of Foreign Affairs.",
+        "Recognition is decided by the law of the country where you live, so spouse-visa and recognition questions should be checked with a family or immigration lawyer there. Our [marriage recognition guidance](/marriage-recognition) and [apostille and attestation service](/apostille-attestation) cover the Pakistani side of that preparation.",
+        "Our role in a civil marriage for foreigners in Pakistan is legal guidance and coordination under Pakistani law: identifying the route, checking documents, coordinating the officiant or registrar and following up registration. Fees depend on the route and the city, so we explain them after reviewing your papers."
       ]
     }
   ],
   "faqs": [
     [
-      "Is there a civil marriage law in Pakistan?",
-      "No general one. Pakistan does not have a secular civil-marriage statute that applies to everyone. Marriages are solemnised under the personal law of the parties: the Muslim Family Laws Ordinance, 1961 for Muslims, the Christian Marriage Act, 1872 for Christians, and separate Hindu and Sikh statutes. The marriage is then registered with the relevant authority, so the resulting record is a civil, government record even though the ceremony follows personal or religious law."
+      "Is civil marriage for foreigners in Pakistan possible?",
+      "Not in the sense of a secular registry-office wedding. Pakistan marries people under their personal law, then records the marriage officially. A foreign partner can usually marry a Pakistani under the law that applies to the couple, such as a Nikah or a Christian marriage, and receives a government record. Two foreigners with no Pakistani partner usually need their embassy or a marriage at home."
     ],
     [
-      "Can two foreign nationals have a civil wedding in Pakistan?",
-      "Usually not under Pakistani law, unless both qualify under one of the personal-law statutes. Foreign couples who want a secular marriage normally marry under their own country's law, for example at their embassy or consulate where it offers marriage services, subject to the embassy's rules. Many embassies do not perform marriages, so check directly. Another common option is a civil ceremony at home and a celebration in Pakistan."
+      "Does a foreign woman have to convert to marry a Pakistani Muslim man?",
+      "Not if she is Christian or Jewish. Under Islamic law as applied in Pakistan, a Muslim man may marry a Christian or Jewish woman by Nikah without her converting, and the Nikah is registered in the usual way. If she follows another faith, the position is more restrictive and should be reviewed before any ceremony is arranged."
     ],
     [
-      "Is a Nikah registered in Pakistan treated as a civil marriage?",
-      "In effect, yes, for official purposes. Once a Nikah is registered with the Union Council, it is entered in government records and a NADRA Marriage Registration Certificate can be issued. That registration is what authorities in Pakistan and abroad generally rely on. Whether a particular foreign country treats it as equivalent to a civil marriage depends on that country's law, so check with a lawyer where you live."
+      "Can a Pakistani Muslim woman marry a foreign non-Muslim man in Pakistan?",
+      "Under the prevailing interpretation of Islamic law in Pakistan, such a marriage is generally not recognised unless the man converts to Islam. Courts require any conversion to be genuine and voluntary. Because the consequences reach immigration and family status abroad, individual advice should be taken before plans are made."
     ],
     [
-      "Can a Muslim man marry a Christian woman in Pakistan?",
-      "Generally yes. Under Islamic law as applied in Pakistan, a Muslim man may marry a Christian or Jewish woman by Nikah, and the marriage is normally registered in the usual way with the Union Council. Her identity documents and, for a foreign national, her passport and visa will be needed. Each case should still be reviewed, because documentation requirements and local practice can differ between districts."
+      "Will my embassy in Islamabad marry us?",
+      "Possibly, but many embassies do not perform marriages, and those that do may limit the service to their own nationals or set their own conditions. Contact the embassy directly well before you travel and ask what it offers, what it needs from each partner and how the marriage is recorded in your home country."
     ],
     [
-      "Can a Muslim woman marry a non-Muslim man in Pakistan?",
-      "Under the prevailing interpretation of Islamic law in Pakistan, such a marriage is generally not recognised unless the man converts to Islam. Courts in Pakistan require any conversion to be genuine and voluntary. An individual case review is recommended before any arrangements are made, including how the marriage would be treated in the couple's country of residence."
+      "What document proves a Nikah for use abroad?",
+      "The computerised NADRA Marriage Registration Certificate (MRC), issued through the Union Council after registration, is the document most foreign authorities expect, usually alongside the Nikah Nama. Both are typically translated and apostilled or attested by the Ministry of Foreign Affairs, depending on the destination country."
     ],
     [
-      "How are Christian marriages registered in Pakistan?",
-      "Christian marriages are generally governed by the Christian Marriage Act, 1872. The marriage is normally solemnised by a licensed minister of religion or a Marriage Registrar appointed under the Act, and entered in the marriage register, with a certificate issued. Local registration practice can differ, so we confirm the correct office and documents for the district where the marriage will take place."
+      "Is there a waiting period before marrying in Pakistan?",
+      "No. Pakistani law has no public notice, objection period or 30-day wait before marriage. That process comes from other countries' laws, such as India's Special Marriage Act. Once both partners are eligible and the documents are ready, the marriage can generally proceed under the applicable personal law."
     ],
     [
-      "Which law applies to Hindu marriages in Pakistan?",
-      "It depends on the province. The Hindu Marriage Act, 2017 applies in Islamabad Capital Territory and, where adopted, in Punjab, Khyber Pakhtunkhwa and Balochistan, while Sindh has its own Sindh Hindu Marriage Act, 2016. Both provide for solemnisation according to Hindu rites and registration. Implementation can vary by district, so the registering office and current forms should be verified before the ceremony."
+      "Which documents should a foreign partner bring?",
+      "Usually a valid passport and Pakistani visa, a single-status or no-impediment certificate where available, proof that any earlier marriage ended, and a conversion certificate if relevant. Documents issued abroad generally need attestation or an apostille and an English translation. The registering office may ask for more, so check the list for your route before travelling."
     ],
     [
-      "What is the legal age for marriage in Pakistan?",
-      "It depends on the province where the marriage takes place. Under current law the minimum age of marriage is 18 for both parties in Punjab (2026), Sindh (Sindh Child Marriages Restraint Act, 2013) and Islamabad Capital Territory (2025); the law of the province where the marriage takes place applies. Identity documents are checked against these requirements before any step is taken."
+      "Can two foreign Christians marry in Pakistan?",
+      "Often yes, under the Christian Marriage Act, 1872, through a licensed minister or a Marriage Registrar appointed under the Act. The marriage is entered in the register and a certificate is issued. Check first with the minister or registrar what they need from foreign nationals, and confirm how your own country will treat the certificate."
     ],
     [
-      "Is a public notice or waiting period required before marriage in Pakistan?",
-      "No. Pakistani marriage law does not require the public notice and 30-day waiting period used under some other countries' civil-marriage laws, such as India's Special Marriage Act. Some foreign websites wrongly describe that process for Pakistan. What is required depends on the applicable personal law, the documents and registration with the correct authority."
+      "What is the minimum age for marriage in Pakistan?",
+      "It depends on the province where the marriage takes place. Under current law the minimum age of marriage is 18 for both parties in Punjab (2026), Sindh (Sindh Child Marriages Restraint Act, 2013) and Islamabad Capital Territory (2025). Identity documents are checked against the law of that province."
     ],
     [
-      "Will my Pakistani marriage be recognised in the UK, USA or Canada?",
-      "It often can be, but recognition depends on the law of the country where you live, not on Pakistan. Authorities generally want a registered marriage record, a certified translation and MOFA attestation or apostille, depending on the destination. Questions about spouse visas or recognition, for example in the UK, should be confirmed with a family or immigration lawyer in that country."
-    ],
-    [
-      "Do witnesses have to be unrelated to the couple?",
-      "Not as a general rule under Pakistani marriage law. For a Nikah, adult witnesses are required and their details are entered in the Nikah Nama; relatives commonly act as witnesses. Other statutes have their own witness requirements. What matters is that the witnesses are eligible under the applicable law and that their identity documents are available, so we confirm this before the ceremony."
-    ],
-    [
-      "What does your civil marriage service include?",
-      "Our service is legal guidance and coordination, not a government function. We identify the applicable law, review documents, coordinate with the Nikah Khawan, minister or registrar, follow up registration and advise on translation and attestation for use abroad. Fees depend on the route and documents involved, so we explain our professional fees separately from any official charges after reviewing your case."
+      "Will my home country recognise a marriage made in Pakistan?",
+      "Often yes, but recognition is decided by the law of the country where you live, not by Pakistan. Most authorities want a registered marriage record, a certified translation and an apostille or attestation. Confirm recognition and spouse-visa rules with a family or immigration lawyer in that country before relying on the marriage."
     ]
   ],
   "related": [
+    "foreign-national-marriage",
     "interfaith-marriage-in-pakistan",
-    "marriage-registration",
-    "nikah-khuwan-services-in-pakistan",
-    "foreign-national-marriage"
+    "marriage-recognition",
+    "nikah-khuwan-services-in-pakistan"
   ],
   "sourceUrl": "https://marriage.international/civil-marriage-service-in-pakistan/"
 }
